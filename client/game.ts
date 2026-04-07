@@ -966,9 +966,6 @@ document.addEventListener('keyup', (e) => {
   keys[e.key] = false;
 });
 
-// Suppress unused variable warning for animationId
-void animationId;
-
 // --- Start ---
 initDunes();
 lastTime = performance.now();
